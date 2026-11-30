@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moraiimobiliaria.com.br/sitemap.xml
