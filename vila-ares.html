@@ -17,7 +17,7 @@
 <header class="wrap">
   <div class="bar">
     <a class="wmlink" href="index.html"><img class="logo" src="logo-vinho.png" alt="Moraí Imobiliária" width="120" height="44"></a>
-    <div class="tag">Sua casa, suas regras.<a class="navlink" href="imoveis.html">Todos os imóveis</a></div>
+    <div class="tag">Sua casa, suas regras.<a class="navlink" href="imoveis.html">Todos os imóveis</a><a class="navlink" href="trabalhe-conosco.html">Trabalhe conosco</a></div>
   </div>
 </header>
 <main class="wrap">
@@ -30,7 +30,7 @@
       <p class="where">Tarjab · Vila da Saúde, São Paulo</p>
       <div class="dprice"><small>preço</small>sob consulta</div>
       <div class="phase" style="max-width:420px"><b>Na planta</b><span></span></div>
-      
+      <a class="cta" href="#contato">Quero saber mais</a>
     </div>
   </div>
   <nav class="tabs" aria-label="Seções"><a href="#sobre">Sobre</a><a href="#obra">Fase da obra</a><a href="#local">Localização</a><a href="#cons">Construtora</a></nav>
@@ -52,6 +52,18 @@
   <section class="sec" id="cons"><h3>Construtora</h3>
     <p><b style="font-weight:500;color:var(--wine)">Tarjab</b></p>
   </section>
+  <section class="sec cli-form" id="contato"><div class="job-form"><h3>Quero saber mais sobre o Vila Ares Fase 1</h3>
+<p class="sub">Deixe seus dados e a equipe da Moraí fala com você.</p>
+<form data-crm="cliente" data-endpoint="https://crm.yzzacrm.com.br/api/intake/cap_YSH7nnoqTRm-JBKBzeRSFlxt" data-texto="Autorizo a Moraí a entrar em contato por WhatsApp, e-mail e telefone." data-emp="Vila Ares Fase 1" novalidate>
+<label class="fld"><span>Nome</span><input name="nome" required autocomplete="name"></label>
+<div class="two"><label class="fld"><span>WhatsApp</span><input name="whatsapp" type="tel" required placeholder="(11) 90000-0000" autocomplete="tel"></label>
+<label class="fld"><span>E-mail (opcional)</span><input name="email" type="email" autocomplete="email"></label></div>
+<label class="fld"><span>Mensagem (opcional)</span><textarea name="mensagem" rows="2"></textarea></label>
+<div class="hp" aria-hidden="true"><label>Não preencha<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label class="opt"><input type="checkbox" name="autorizo" required><span>Autorizo a Moraí a entrar em contato por WhatsApp, e-mail e telefone.</span></label>
+<button class="job-btn" type="submit">Enviar</button>
+<p class="job-msg" role="status" aria-live="polite"></p></form>
+<div class="job-done"><h3>Recebemos seu contato.</h3><p>A equipe da Moraí vai falar com você em breve.</p></div></div></section>
   <section class="sec" id="rel"><h3>Outros empreendimentos</h3>
     <ul class="rel"><li><a href="well-perdizes.html">Well Perdizes</a><span>Perdizes · sob consulta</span></li><li><a href="linn-vila-mariana.html">Linn Vila Mariana</a><span>Vila Mariana · a partir de R$ 321.000</span></li><li><a href="arvo-teixeira-da-silva.html">Arvo Teixeira da Silva</a><span>Paraíso · a partir de R$ 383.000</span></li><li><a href="moma-studios.html">MOMA Studios +</a><span>Moema · sob consulta</span></li></ul>
   </section>
@@ -62,5 +74,6 @@
   <p>O percentual de avanço da obra aparece só onde a própria construtora divulga, como a Kazzas.</p>
   <p>Construtoras parceiras: Cury, Plano&amp;Plano, Vivaz, Kazzas, Kallas e Evoluc.</p>
 </footer>
+<script src="crm.js" defer></script>
 </body>
 </html>

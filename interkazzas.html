@@ -17,7 +17,7 @@
 <header class="wrap">
   <div class="bar">
     <a class="wmlink" href="index.html"><img class="logo" src="logo-vinho.png" alt="Moraí Imobiliária" width="120" height="44"></a>
-    <div class="tag">Sua casa, suas regras.<a class="navlink" href="imoveis.html">Todos os imóveis</a></div>
+    <div class="tag">Sua casa, suas regras.<a class="navlink" href="imoveis.html">Todos os imóveis</a><a class="navlink" href="trabalhe-conosco.html">Trabalhe conosco</a></div>
   </div>
 </header>
 <main class="wrap">
@@ -30,7 +30,7 @@
       <p class="where">Kazzas · Interlagos, São Paulo</p>
       <div class="dprice"><small>preço</small>sob consulta</div>
       <div class="phase" style="max-width:420px"><b>Pronto para morar</b><span>Entrega Pronto</span></div>
-      
+      <a class="cta" href="#contato">Quero saber mais</a>
     </div>
   </div>
   <nav class="tabs" aria-label="Seções"><a href="#sobre">Sobre</a><a href="#obra">Fase da obra</a><a href="#lazer">Diferenciais</a><a href="#local">Localização</a><a href="#cons">Construtora</a></nav>
@@ -52,6 +52,18 @@
   <section class="sec" id="cons"><h3>Construtora</h3>
     <p><b style="font-weight:500;color:var(--wine)">Kazzas</b>. Construtora parceira da Moraí.</p>
   </section>
+  <section class="sec cli-form" id="contato"><div class="job-form"><h3>Quero saber mais sobre o Inter Kazzas Interlagos</h3>
+<p class="sub">Deixe seus dados e a equipe da Moraí fala com você.</p>
+<form data-crm="cliente" data-endpoint="https://crm.yzzacrm.com.br/api/intake/cap_YSH7nnoqTRm-JBKBzeRSFlxt" data-texto="Autorizo a Moraí a entrar em contato por WhatsApp, e-mail e telefone." data-emp="Inter Kazzas Interlagos" novalidate>
+<label class="fld"><span>Nome</span><input name="nome" required autocomplete="name"></label>
+<div class="two"><label class="fld"><span>WhatsApp</span><input name="whatsapp" type="tel" required placeholder="(11) 90000-0000" autocomplete="tel"></label>
+<label class="fld"><span>E-mail (opcional)</span><input name="email" type="email" autocomplete="email"></label></div>
+<label class="fld"><span>Mensagem (opcional)</span><textarea name="mensagem" rows="2"></textarea></label>
+<div class="hp" aria-hidden="true"><label>Não preencha<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label class="opt"><input type="checkbox" name="autorizo" required><span>Autorizo a Moraí a entrar em contato por WhatsApp, e-mail e telefone.</span></label>
+<button class="job-btn" type="submit">Enviar</button>
+<p class="job-msg" role="status" aria-live="polite"></p></form>
+<div class="job-done"><h3>Recebemos seu contato.</h3><p>A equipe da Moraí vai falar com você em breve.</p></div></div></section>
   <section class="sec" id="rel"><h3>Outros empreendimentos</h3>
     <ul class="rel"><li><a href="vila-carrao.html">Kazzas Vila Carrão</a><span>Vila Carrão · sob consulta</span></li><li><a href="kazzas-santo-amaro.html">Kazzas Santo Amaro</a><span>Santo Amaro · sob consulta</span></li><li><a href="kazzas-vila-das-merces.html">Kazzas Vila das Mercês</a><span>Vila das Mercês · sob consulta</span></li><li><a href="arena-kazzas-itaquera-4.html">Arena Kazzas Itaquera 4</a><span>Itaquera · sob consulta</span></li></ul>
   </section>
@@ -62,5 +74,6 @@
   <p>O percentual de avanço da obra aparece só onde a própria construtora divulga, como a Kazzas.</p>
   <p>Construtoras parceiras: Cury, Plano&amp;Plano, Vivaz, Kazzas, Kallas e Evoluc.</p>
 </footer>
+<script src="crm.js" defer></script>
 </body>
 </html>
