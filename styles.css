@@ -171,3 +171,6 @@ html{scroll-behavior:smooth}
 .cli-form{margin:0}.cli-form .job-form{margin:0}
 #contato{scroll-margin-top:24px}
 .job-done h2{margin:0 0 8px}
+
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ob{display:grid;grid-template-columns:minmax(150px,240px) 1fr 44px;gap:12px;align-items:center;margin:6px 0;font-size:14px}.ob i{height:6px;background:#dccfc6;display:block}.ob i b{display:block;height:100%;background:var(--wine)}.ob em{font-style:normal;text-align:right}
